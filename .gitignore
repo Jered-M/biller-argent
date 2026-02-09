@@ -1,43 +1,21 @@
-# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+# Binaries and heavy files
+*.apk
+*.aab
+*.zip
+*.h5
+*.tflite
+*.pb
+/apks-folder/
+/app-final-extracted/
+/cloud-export/
+debug_uploads/
+server/debug_images/
 
-# dependencies
+# Expo / Node
 node_modules/
-
-# Expo
 .expo/
 dist/
-web-build/
-expo-env.d.ts
+.venv/
 
-# Native
-.kotlin/
-*.orig.*
-*.jks
-*.p8
-*.p12
-*.key
-*.mobileprovision
-
-# Metro
-.metro-health-check*
-
-# debug
-npm-debug.*
-yarn-debug.*
-yarn-error.*
-
-# macOS
-.DS_Store
-*.pem
-
-# local env files
-.env*.local
-
-# typescript
-*.tsbuildinfo
-
-app-example
-
-# generated native folders
-/ios
-/android
+# Logs
+*.log
